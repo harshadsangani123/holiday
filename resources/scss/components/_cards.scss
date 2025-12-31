@@ -1,0 +1,40 @@
+.card {
+  border: 1px solid $border-color;
+  border-radius: $border-radius-md;
+  overflow: hidden;
+  transition: transform $transition-base, box-shadow $transition-base;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  &__image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  &__body {
+    padding: $spacing-md;
+  }
+
+  &__title {
+    font-size: $font-size-large;
+    font-weight: $font-weight-bold;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__meta {
+    color: $text-secondary;
+    font-size: $font-size-small;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__price {
+    font-size: $font-size-large;
+    font-weight: $font-weight-bold;
+    color: $text-primary;
+  }
+}
+

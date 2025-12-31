@@ -1,0 +1,21 @@
+.hero {
+  padding: $spacing-2xl 0;
+  text-align: center;
+  background-color: $bg-light;
+
+  &__title {
+    font-size: 3rem;
+    margin-bottom: $spacing-md;
+  }
+
+  &__subtitle {
+    font-size: $font-size-large;
+    color: $text-secondary;
+    margin-bottom: $spacing-xl;
+  }
+}
+
+.featured-plans {
+  padding: $spacing-2xl 0;
+}
+
